@@ -1,0 +1,12 @@
+pandas>=2.0
+numpy>=1.26
+matplotlib>=3.8
+seaborn>=0.13
+plotly>=5.20
+pillow>=10.0
+reportlab>=4.0
+nbformat>=5.9
+nbconvert>=7.0
+jupyterlab>=4.0
+# optional, only for the PyGWalker cell in notebook 03
+# pygwalker>=0.4

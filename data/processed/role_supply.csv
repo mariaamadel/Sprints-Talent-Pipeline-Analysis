@@ -1,0 +1,51 @@
+role_id,job_title,company_tier,minimum_assessment_threshold,priority_weight,candidates,median_fit,above_80
+REQ-1002,Data Scientist I,Tier 1,92,0.95,1382,56.9,3
+REQ-1013,Risk Analyst,Tier 2,80,0.7,31,55.26,0
+REQ-1029,Credit Risk Modeler,Tier 1,92,0.94,15,53.46,0
+REQ-1026,EdTech Analytics Manager,Tier 2,84,0.8,79,50.91,0
+REQ-1008,Healthcare Data Analyst,Tier 2,82,0.8,222,50.58,0
+REQ-1007,Machine Learning Engineer,Tier 1,95,1.0,106,49.26,0
+REQ-1001,Junior Data Analyst,Tier 1,85,0.9,1857,49.12,0
+REQ-1009,Data Engineer I,Tier 1,90,0.95,24,46.66,0
+REQ-1031,IoT Data Analyst,Tier 1,89,0.9,1,44.69,0
+REQ-1023,Data Governance Analyst,Tier 2,80,0.7,1330,43.04,0
+REQ-1027,Junior Data Engineer,Tier 2,79,0.72,16,41.74,0
+REQ-1030,Pricing Analyst,Tier 2,81,0.76,2,37.82,0
+REQ-1019,Supply Chain Analyst,Tier 2,78,0.68,1,33.61,0
+REQ-1010,Junior Quantitative Analyst,Tier 1,94,0.98,0,0.0,0
+REQ-1006,Marketing Data Analyst,Tier 3,70,0.4,0,0.0,0
+REQ-1005,Analytics Engineer,Tier 2,80,0.75,0,0.0,0
+REQ-1004,Product Analyst,Tier 1,88,0.85,0,0.0,0
+REQ-1003,BI Developer,Tier 2,78,0.7,0,0.0,0
+REQ-1018,AI Research Assistant,Tier 1,95,0.85,0,0.0,0
+REQ-1017,HR Analytics Specialist,Tier 2,76,0.6,0,0.0,0
+REQ-1016,Junior Python Developer (Data),Tier 3,70,0.45,0,0.0,0
+REQ-1015,Fraud Detection Analyst,Tier 1,91,0.92,0,0.0,0
+REQ-1014,Operations Data Analyst,Tier 2,75,0.65,0,0.0,0
+REQ-1012,Data Science Consultant,Tier 1,89,0.9,0,0.0,0
+REQ-1011,Customer Insights Analyst,Tier 3,72,0.5,0,0.0,0
+REQ-1020,NLP Engineer,Tier 1,93,0.95,0,0.0,0
+REQ-1025,Financial Data Analyst,Tier 1,88,0.88,0,0.0,0
+REQ-1024,Geospatial Data Analyst,Tier 3,75,0.5,0,0.0,0
+REQ-1021,Sports Analytics Specialist,Tier 3,74,0.55,0,0.0,0
+REQ-1022,Game Data Analyst,Tier 2,82,0.75,0,0.0,0
+REQ-1028,Social Media Analyst,Tier 3,70,0.4,0,0.0,0
+REQ-1032,Sustainability Data Analyst,Tier 3,73,0.45,0,0.0,0
+REQ-1033,Computer Vision Engineer,Tier 1,96,0.98,0,0.0,0
+REQ-1034,Sales Operations Analyst,Tier 2,77,0.65,0,0.0,0
+REQ-1035,Revenue Assurance Analyst,Tier 2,80,0.7,0,0.0,0
+REQ-1036,Cybersecurity Data Analyst,Tier 1,90,0.92,0,0.0,0
+REQ-1037,Market Research Analyst,Tier 3,71,0.5,0,0.0,0
+REQ-1038,Clinical Data Analyst,Tier 2,84,0.82,0,0.0,0
+REQ-1039,Algorithmic Trader,Tier 1,97,1.0,0,0.0,0
+REQ-1040,Behavioral Data Scientist,Tier 1,91,0.89,0,0.0,0
+REQ-1041,Real Estate Data Analyst,Tier 3,72,0.45,0,0.0,0
+REQ-1042,Energy Trading Analyst,Tier 2,83,0.78,0,0.0,0
+REQ-1043,Bioinformatics Analyst,Tier 1,92,0.9,0,0.0,0
+REQ-1044,Quality Assurance Data Analyst,Tier 3,70,0.35,0,0.0,0
+REQ-1045,Recommendation Systems Engineer,Tier 1,94,0.96,0,0.0,0
+REQ-1046,Inventory Planning Analyst,Tier 2,79,0.7,0,0.0,0
+REQ-1047,Junior Big Data Developer,Tier 2,81,0.74,0,0.0,0
+REQ-1048,Public Policy Data Analyst,Tier 3,75,0.55,0,0.0,0
+REQ-1049,AgriTech Data Scientist,Tier 2,86,0.85,0,0.0,0
+REQ-1050,Chief Data Officer Apprentice,Tier 1,95,1.0,0,0.0,0

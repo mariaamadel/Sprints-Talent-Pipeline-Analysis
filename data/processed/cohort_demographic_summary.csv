@@ -1,0 +1,37 @@
+cohort_id,track_name,demographic_group,learners,median_smi,median_engagement,mean_engagement,median_capstone,completion_rate
+2023-Q1-AI,AI & Machine Learning,Group_A,139,85.1,81.0,77.62,87.0,0.79
+2023-Q1-AI,AI & Machine Learning,Group_B,119,84.08,81.0,78.25,85.0,0.8
+2023-Q1-AI,AI & Machine Learning,Group_C,128,83.8,81.0,79.01,85.0,0.84
+2023-Q1-AI,AI & Machine Learning,Group_D,79,83.48,78.0,76.77,84.0,0.76
+2023-Q1-DA,Advanced Data Analysis,Group_A,272,82.0,78.0,76.04,82.0,0.83
+2023-Q1-DA,Advanced Data Analysis,Group_B,191,80.45,78.0,75.83,82.0,0.76
+2023-Q1-DA,Advanced Data Analysis,Group_C,188,80.6,78.0,75.23,82.0,0.83
+2023-Q1-DA,Advanced Data Analysis,Group_D,120,79.0,76.5,76.51,79.5,0.83
+2023-Q1-FS,Full Stack Web Development,Group_A,154,80.05,76.0,74.8,81.0,0.78
+2023-Q1-FS,Full Stack Web Development,Group_B,107,80.25,76.0,74.38,82.0,0.81
+2023-Q1-FS,Full Stack Web Development,Group_C,128,78.22,75.0,73.13,79.0,0.84
+2023-Q1-FS,Full Stack Web Development,Group_D,84,81.7,77.0,76.92,83.0,0.8
+2023-Q2-AI,AI & Machine Learning,Group_A,142,85.0,81.0,79.75,86.0,0.85
+2023-Q2-AI,AI & Machine Learning,Group_B,105,86.42,81.0,80.28,85.0,0.87
+2023-Q2-AI,AI & Machine Learning,Group_C,120,85.15,82.5,80.51,87.0,0.84
+2023-Q2-AI,AI & Machine Learning,Group_D,86,86.8,81.0,77.6,89.0,0.77
+2023-Q2-DA,Advanced Data Analysis,Group_A,257,83.2,78.0,77.73,84.0,0.82
+2023-Q2-DA,Advanced Data Analysis,Group_B,163,80.82,78.0,76.1,82.0,0.82
+2023-Q2-DA,Advanced Data Analysis,Group_C,181,80.65,77.0,75.87,81.0,0.86
+2023-Q2-DA,Advanced Data Analysis,Group_D,127,80.9,78.0,74.33,81.0,0.81
+2023-Q2-FS,Full Stack Web Development,Group_A,178,79.65,76.0,74.14,81.0,0.83
+2023-Q2-FS,Full Stack Web Development,Group_B,106,80.87,76.0,75.26,81.0,0.85
+2023-Q2-FS,Full Stack Web Development,Group_C,102,80.18,77.0,75.47,81.0,0.86
+2023-Q2-FS,Full Stack Web Development,Group_D,74,82.5,76.0,74.57,83.0,0.85
+2023-Q3-AI,AI & Machine Learning,Group_A,164,85.68,83.0,80.95,85.0,0.85
+2023-Q3-AI,AI & Machine Learning,Group_B,126,84.7,81.0,78.88,85.0,0.88
+2023-Q3-AI,AI & Machine Learning,Group_C,101,83.1,80.0,78.33,84.0,0.86
+2023-Q3-AI,AI & Machine Learning,Group_D,89,83.05,79.0,77.72,84.0,0.78
+2023-Q3-DA,Advanced Data Analysis,Group_A,263,80.75,78.0,75.1,82.0,0.82
+2023-Q3-DA,Advanced Data Analysis,Group_B,205,82.7,78.0,77.46,83.0,0.82
+2023-Q3-DA,Advanced Data Analysis,Group_C,186,80.85,78.0,74.73,80.0,0.85
+2023-Q3-DA,Advanced Data Analysis,Group_D,124,81.18,78.0,75.4,82.0,0.84
+2023-Q3-FS,Full Stack Web Development,Group_A,139,81.08,76.0,71.92,83.0,0.78
+2023-Q3-FS,Full Stack Web Development,Group_B,119,80.45,76.0,72.24,81.0,0.88
+2023-Q3-FS,Full Stack Web Development,Group_C,112,77.93,76.0,74.44,79.5,0.84
+2023-Q3-FS,Full Stack Web Development,Group_D,88,79.05,76.0,73.15,80.0,0.83

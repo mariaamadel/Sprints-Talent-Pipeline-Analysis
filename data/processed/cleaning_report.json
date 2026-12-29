@@ -1,0 +1,15 @@
+{
+  "raw_rows": 5200,
+  "raw_learners": 5066,
+  "exact_duplicates": 134,
+  "rows_after_dedupe": 5066,
+  "engagement_missing": 157,
+  "engagement_sentinel_999": 18,
+  "engagement_above_100": 63,
+  "engagement_negative": 75,
+  "engagement_invalidated": 138,
+  "engagement_imputed": 295,
+  "module_missing_total": 2279,
+  "capstone_missing": 386,
+  "graduation_date_missing": 385
+}
